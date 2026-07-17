@@ -6,7 +6,7 @@ Production-ready .NET template optimized for AI-assisted development and Deployx
 
 Deploy this production-ready template directly to Deployxa Cloud.
 
-[![Deploy with Deployxa](branding/deploy-button.svg)](https://deployxa.com/dashboard/new?repo=https%3A%2F%2Fgithub.com%2Fdeployxa-templates%2Fdeployxa-dotnet&template=dotnet&framework=other&branch=main&name=deployxa-dotnet&runtime=.NET+8&package_manager=nuget&build_command=dotnet+publish+-c+Release+-o+out&start_command=dotnet+out%2Fdeployxa-dotnet.dll&dockerfile=Dockerfile&version=1.0.0&build_time=60s&image_size=210MB&env_vars=PORT%2CASPNETCORE_ENVIRONMENT)
+[![Deploy with Deployxa](branding/deploy-button.svg)](https://deployxa.com/dashboard/new?repo=https://github.com/deployxa-templates/deployxa-dotnet)
 
 ### Or deploy using the CLI
 
